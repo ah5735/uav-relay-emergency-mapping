@@ -34,9 +34,4 @@ Typical dependencies may include:
 
 Please install the required packages in your Python environment before running the code.
 
-## Usage
 
-Run the main script:
-
-```bash
-python main4_modified.py
